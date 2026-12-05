@@ -10,11 +10,11 @@ MenuPro gives restaurant staff one place to manage menu items, categories, inven
 
 ## Live Demo
 
-[Open MenuPro](https://notthatslayer.github.io/MenuPro/)
+[Open MenuPro](https://defftayyab.github.io/MenuPro/)
 
 ## GitHub Repository
 
-[View the source code](https://github.com/notthatslayer/MenuPro/)
+[View the source code](https://github.com/defftayyab/MenuPro/)
 
 ## Features
 
