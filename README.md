@@ -2,8 +2,6 @@
 
 # MenuPro
 
-A restaurant menu management web application built as part of my Web Development internship task.
-
 MenuPro gives restaurant staff one place to manage menu items, categories, inventory, pricing offers, dietary tags, menu versions, analytics, and reports. It also includes a customer-facing digital menu.
 
 </div>
